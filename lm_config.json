@@ -1,0 +1,8 @@
+{
+  "model": {"context": 64, "d": 128, "heads": 4, "layers": 3},
+  "threads": 4, "batch": 16, "pilot_steps": 30,
+  "tune_seed": 29, "tune_steps": 300, "main_steps": 1200, "interval": 200,
+  "seeds": [31, 32, 33, 34, 35, 36],
+  "rates": {"AdamW": [0.001, 0.003, 0.006], "Muon": [0.005, 0.01, 0.02]},
+  "aux_lr": 0.003, "decay": 0.01, "beta": 0.95, "betas": [0.9, 0.95]
+}

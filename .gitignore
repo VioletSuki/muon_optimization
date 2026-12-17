@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+data/
+runs/
+rerun/
+generated/
+*.tmp
+*.pt
+*.pth
+*.log
